@@ -2,7 +2,7 @@
 
 **Is this notification worth sending?** PingWorth weighs the visit you gain today against the chance of losing the user for good.
 
-[![CI](https://github.com/ArunVijayNura/pingworth/actions/workflows/ci.yml/badge.svg)](https://github.com/ArunVijayNura/pingworth/actions/workflows/ci.yml)
+**[▶ Try it live](https://pingworth.streamlit.app/)** · [![CI](https://github.com/ArunVijayNura/pingworth/actions/workflows/ci.yml/badge.svg)](https://github.com/ArunVijayNura/pingworth/actions/workflows/ci.yml)
 
 ![Deciding on one ping](docs/img/demo.png)
 
