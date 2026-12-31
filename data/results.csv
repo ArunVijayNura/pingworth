@@ -1,0 +1,31 @@
+world,rule,visits,extra,sent,opens,reachable,left,extra_spread
+Main,No pings at all,19.7542,0.0,0.0,0.0,1.0,0.0,0.0
+Main,One a day,18.9172,-0.8369,62.3077,0.0395,0.4607,0.1354,0.1636
+Main,Up to 3 a week,20.5799,0.8258,33.1841,0.1152,0.8939,0.027,0.0827
+Main,Up to 1 a week,20.3254,0.5713,11.8663,0.1852,0.9755,0.006,0.0261
+Main,Only people who open a lot,20.1601,0.4059,17.331,0.1664,0.9445,0.0138,0.0871
+Main,PingWorth,20.5653,0.8112,21.7059,0.1412,0.9462,0.0134,0.0475
+Pings work twice as well,No pings at all,19.7542,0.0,0.0,0.0,1.0,0.0,0.0
+Pings work twice as well,One a day,19.679,-0.0751,62.6464,0.0511,0.4658,0.1341,0.0925
+Pings work twice as well,Up to 3 a week,21.7074,1.9533,33.2168,0.1489,0.8957,0.0265,0.0379
+Pings work twice as well,Up to 1 a week,20.9672,1.213,11.8689,0.2392,0.9759,0.0059,0.0157
+Pings work twice as well,Only people who open a lot,20.834,1.0799,17.6088,0.2026,0.9458,0.0135,0.037
+Pings work twice as well,PingWorth,21.6042,1.85,24.381,0.1807,0.9364,0.016,0.021
+Pings work half as well,No pings at all,19.7542,0.0,0.0,0.0,1.0,0.0,0.0
+Pings work half as well,One a day,18.5113,-1.2429,61.7342,0.0337,0.4516,0.1378,0.1433
+Pings work half as well,Up to 3 a week,20.0074,0.2533,33.1257,0.0983,0.8906,0.0279,0.0589
+Pings work half as well,Up to 1 a week,20.0031,0.2489,11.8619,0.1582,0.9748,0.0061,0.0179
+Pings work half as well,Only people who open a lot,19.8286,0.0745,17.1789,0.1484,0.9431,0.0142,0.0679
+Pings work half as well,PingWorth,20.0654,0.3113,18.4683,0.1193,0.9532,0.0118,0.0417
+Users are twice as easy to annoy,No pings at all,19.7542,0.0,0.0,0.0,1.0,0.0,0.0
+Users are twice as easy to annoy,One a day,18.0308,-1.7233,48.3654,0.0415,0.2669,0.1832,0.1532
+Users are twice as easy to annoy,Up to 3 a week,20.2903,0.5362,31.5536,0.1153,0.8063,0.0488,0.0929
+Users are twice as easy to annoy,Up to 1 a week,20.2579,0.5038,11.7358,0.1853,0.9524,0.0119,0.0345
+Users are twice as easy to annoy,Only people who open a lot,19.9396,0.1854,16.6193,0.1659,0.8972,0.0257,0.1015
+Users are twice as easy to annoy,PingWorth,20.3835,0.6293,17.4121,0.1433,0.9189,0.0206,0.0244
+Users are half as easy to annoy,No pings at all,19.7542,0.0,0.0,0.0,1.0,0.0,0.0
+Users are half as easy to annoy,One a day,19.6373,-0.1169,73.2692,0.0385,0.649,0.0877,0.1296
+Users are half as easy to annoy,Up to 3 a week,20.7424,0.9883,34.0652,0.1152,0.9444,0.0141,0.0672
+Users are half as easy to annoy,Up to 1 a week,20.3589,0.6047,11.9337,0.1853,0.9876,0.0031,0.0217
+Users are half as easy to annoy,Only people who open a lot,20.2782,0.524,17.7115,0.1667,0.9712,0.0074,0.0693
+Users are half as easy to annoy,PingWorth,20.7,0.9459,27.1555,0.13,0.9607,0.0099,0.0548
